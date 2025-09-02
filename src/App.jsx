@@ -10,6 +10,7 @@ import BulbOnOff from "./hooks/useState/BulbOnOff";
 import DifferentColor from "./hooks/useState/DifferentColor";
 import Faqs from "./hooks/useState/Faqs";
 import TodoList from "./hooks/useState/TodoList";
+import TodoListRemoveDElete from "./hooks/useState/TodoListRemoveDelete.jsx";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -23,9 +24,10 @@ function App() {
       {/*<Faqs/>*/}
       {/* <Increment/>*/}
       {/*<BulbOnOff/>*/}
-      <TodoList />
+      {/*<TodoList />*/}
+      <TodoListRemoveDElete/>
     </>
   );
-}
+} 
 
 export default App;
