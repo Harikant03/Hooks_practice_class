@@ -1,7 +1,6 @@
-import { useState } from "react";
+
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
-import "./App.css";
 import Increment from "./hooks/useState/increment";
 import ColorPick from "./hooks/useState/ColorPick";
 import CapitalPicker from "./hooks/useState/CapitalPicker";
@@ -11,9 +10,16 @@ import DifferentColor from "./hooks/useState/DifferentColor";
 import Faqs from "./hooks/useState/Faqs";
 import TodoList from "./hooks/useState/TodoList";
 import TodoListRemoveDElete from "./hooks/useState/TodoListRemoveDelete.jsx";
+import ApiCalling from "./hooks/useEffect/apiCalling.jsx";
+import Search from "./hooks/useEffect/Search.jsx";
+import DataSearching from "./hooks/useState/DataSearching.jsx";
+import TodoApp from "./hooks/useState/TodoApp.jsx";
+import FormValidation from "./hooks/useState/FormValidation.jsx";
+import Installment from "./hooks/useState/Installment.jsx";
+
+
 
 function App() {
-  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -25,7 +31,13 @@ function App() {
       {/* <Increment/>*/}
       {/*<BulbOnOff/>*/}
       {/*<TodoList />*/}
-      <TodoListRemoveDElete/>
+      {/*<TodoListRemoveDElete/>*/}
+      {/*<ApiCalling/>*/}
+      {/*<Search/>*/}
+      <DataSearching/>
+      {/* <TodoApp/> */}
+      {/*<FormValidation/>*/}
+      {/* <Installment/> */}
     </>
   );
 } 
